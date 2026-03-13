@@ -124,7 +124,7 @@
     "xterm-addon-unicode11": "0.5.0",
     "xterm-addon-webgl": "0.15.0-beta.15",
     "xterm-headless": "5.2.0-beta.49",
-    "yauzl": "^2.9.2",
+    "yauzl": "^3.2.1",
     "yazl": "^2.4.3",
     "zone.js": "^0.11.4"
   },
@@ -217,7 +217,7 @@
     "lazy.js": "^0.4.2",
     "merge-options": "^1.0.1",
     "mime": "^1.4.1",
-    "minimatch": "^3.0.4",
+    "minimatch": "^3.1.4",
     "minimist": "^1.2.6",
     "mkdirp": "^1.0.4",
     "mocha": "^9.2.2",
